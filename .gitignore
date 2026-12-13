@@ -1,0 +1,16 @@
+# Build output
+*.o
+*.obj
+*.exe
+*.lst
+*.out
+numeric_inspector
+
+# SASM / editor temporary files
+*.tmp
+*.bak
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
